@@ -20,7 +20,7 @@ Working Papers
 
 (9) **[Conduct in U.S. Labor Markets](/files/RSY_December2026.pdf)** (with [Bradley Setzler](https://www.bradleysetzler.com/) and [Chen Yeh](https://sites.google.com/site/chenyeh/) )
 
-May 2026 --  [PDF](/files/RSY_December2026.pdf){: .btn--research} 
+December 2026 --  [PDF](/files/RSY_December2026.pdf){: .btn--research} 
 
 (8) **[Monopsony and Backloaded Compensation: Theory and Evidence from Public Accountants](/files/Markdown_dynamics_July2026.pdf)** (with [Bernardo Silveira](http://www.bernardosilveira.net/))
 
