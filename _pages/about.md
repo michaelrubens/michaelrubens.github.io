@@ -18,9 +18,9 @@ I am also a Faculty Research Fellow at the [NBER](https://www.nber.org/), a Rese
 Working Papers
 ======
 
-(9) **Conduct in U.S. Labor Markets** (with [Bradley Setzler](https://www.bradleysetzler.com/) and [Chen Yeh](https://sites.google.com/site/chenyeh/) )
+(9) **[Conduct in U.S. Labor Markets](/files/RSY_December2026.pdf)** (with [Bradley Setzler](https://www.bradleysetzler.com/) and [Chen Yeh](https://sites.google.com/site/chenyeh/) )
 
-May 2026 -- available to present
+May 2026 --  [PDF](/files/RSY_December2026.pdf){: .btn--research} 
 
 (8) **[Monopsony and Backloaded Compensation: Theory and Evidence from Public Accountants](/files/Markdown_dynamics_July2026.pdf)** (with [Bernardo Silveira](http://www.bernardosilveira.net/))
 
