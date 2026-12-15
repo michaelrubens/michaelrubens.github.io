@@ -35,7 +35,7 @@ August 2026   -- [PDF](/files/demirer_rubens.pdf){: .btn--research}  [NBER WP](h
 
 (6) **[Labor-Market Power, Deadweight Loss, and Technology Adoption](/files/Techadoption.pdf)** 
 
- _Revise & Resubmit, **Review of Economic Studies**_
+ _Revised & Resubmitted, **Review of Economic Studies**_
  
  December 2026  -- [PDF](/files/Techadoption.pdf){: .btn--research}  [NBER WP](https://www.nber.org/papers/w30586){: .btn--research}  
  
