@@ -20,7 +20,9 @@ Working Papers
 
 (9) **[Conduct in U.S. Labor Markets](/files/RSY_December2026.pdf)** (with [Bradley Setzler](https://www.bradleysetzler.com/) and [Chen Yeh](https://sites.google.com/site/chenyeh/) ) 
 
-December 2026 --  [PDF](/files/RSY_December2026.pdf){: .btn--research}  [NBER WP](https://www.nber.org/papers/w36153){: .btn--research} [Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html){: .btn--research}
+December 2026 --  [PDF](/files/RSY_December2026.pdf){: .btn--research}  [NBER WP](https://www.nber.org/papers/w36153){: .btn--research} 
+
+_Media coverage: [Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html)_
 
   
 
@@ -70,7 +72,9 @@ _**International Journal of Industrial Organization**, 102_, September 2025 (Spe
  _**American Economic Review**_, _113(9) pp. 2382-2410_, 
 September 2023  
 
- [PDF](/files/AER_2021_0383_main.pdf){: .btn--research}  [Appendix](/files/AER_2021_0383_appendix.pdf){: .btn--research}  [Replication](https://www.openicpsr.org/openicpsr/project/186041/version/V1/view){: .btn--research}  [VoxDev Article](https://voxdev.org/topic/agriculture/dominant-buyers-and-rural-development-evidence-china){: .btn--research} [Chicago Booth Review]([https://voxdev.org/topic/agriculture/dominant-buyers-and-rural-development-evidence-china](https://www.chicagobooth.edu/review/are-employers-playing-game-monopsony)){: .btn--research}
+ [PDF](/files/AER_2021_0383_main.pdf){: .btn--research}  [Appendix](/files/AER_2021_0383_appendix.pdf){: .btn--research}  [Replication](https://www.openicpsr.org/openicpsr/project/186041/version/V1/view){: .btn--research} 
+ 
+ _Media coverage: [VoxDev](https://voxdev.org/topic/agriculture/dominant-buyers-and-rural-development-evidence-china) ,  [Chicago Booth Review](https://www.chicagobooth.edu/review/are-employers-playing-game-monopsony)_
 
 (1) **[Management, Productivity, and Technology Choices: Evidence from U.S. Mining Schools](/files/RJE_MS202112696_final.pdf)**
 
