@@ -22,7 +22,7 @@ Working Papers
 
 December 2026 --  [PDF](/files/RSY_December2026.pdf){: .btn--research}  [NBER WP](https://www.nber.org/papers/w36153){: .btn--research}
 
-Media coverage: [marginal revolution](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html){: .btn--research} 
+Media coverage: [Marginal revolution](https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html){: .btn--research} 
 
 (8) **[Monopsony and Backloaded Compensation: Theory and Evidence from Public Accountants](/files/Markdown_dynamics_July2026.pdf)** (with [Bernardo Silveira](http://www.bernardosilveira.net/))
 
